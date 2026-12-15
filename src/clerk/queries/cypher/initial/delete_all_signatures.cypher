@@ -1,0 +1,2 @@
+MATCH (s:Signature)
+DETACH DELETE s

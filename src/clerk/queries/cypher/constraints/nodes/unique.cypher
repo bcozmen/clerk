@@ -1,0 +1,3 @@
+CREATE CONSTRAINT {name} IF NOT EXISTS
+FOR (p:{label})
+REQUIRE p.{var} IS UNIQUE;

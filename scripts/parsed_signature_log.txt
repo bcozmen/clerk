@@ -1,0 +1,3095 @@
+Signature for Theophile Carr (tcarr@gmail.com):
+Original: 
+StreamVibe Studios
+Coordinator
++1 (408) 996-8015
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 996-8015"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Maximilian Rocca (rocca.maximilian@gmail.com):
+Original: 
+Attorney
++1 (408) 504-2654
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 504-2654"
+  ],
+  "job_title": "Attorney"
+}
+========================================
+Signature for Henriette Norman (henriettenorman@gmail.com):
+Original: 
+Coordinator
+M: +1 (408) 376-9905
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 376-9905"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Aida Casale (aida@gmail.com):
+Original: 
++1 (650) 640-5020 | acasale@streamvibestudios.com
+Coordinator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 640-5020"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for David Pena (Davepena@gmail.com):
+Original: 
+Accountant
+M: +1 (650) 375-4584
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 375-4584"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Bo Kuhnert (bo@streamvibestudios.com):
+Original: 
+P: +1 (650) 674-3067
+Systems Administrator, StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 674-3067"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ana Luiza Hurtado (a.hurtado@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Systems Administrator
++1 (650) 738-6658
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 738-6658"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Victoria Oneal (Toryo@comcast.net):
+Original: 
+Systems Administrator
++1 (650) 397-3620 | Tory_oneal@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 397-3620"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Birgitta Martins (bmartins@streamvibestudios.com):
+Original: 
+StreamVibe Studios
++1 (415) 463-5409 |
+www.streamvibestudios.com/people/bmartins
+Director of Strategic Partnerships, Strategic Partnerships & Business Development
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 463-5409"
+  ],
+  "job_title": "Director of Strategic Partnerships",
+  "seniority": "Director",
+  "company": "StreamVibe Studios",
+  "department": "Strategic Partnerships & Business Development",
+  "websites": [
+    "www.streamvibestudios.com/people/bmartins"
+  ]
+}
+========================================
+Signature for Elizabeth Mispelen (Betty.mispelen@hotmail.com):
+Original: 
+Marketing Specialist
+**********Parsed: 
+{
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Nelly Andrews (nandrews@gmail.com):
+Original: 
+Coordinator | +1 (510) 946-8553
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 946-8553"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Adam Garcia (garcia.adam@gmail.com):
+Original: 
+Coordinator
++1 (415) 985-1608
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 985-1608"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Luis Angel Pincherle (pincherle.luis@gmail.com):
+Original: 
++1 (510) 173-6674
+Coordinator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 173-6674"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Jessica Warren (warren.Jessie@gmail.com):
+Original: 
+Business Analyst | +1 (650) 520-2335
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 520-2335"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Thomas Conceicao (Tom_conceicao@streamvibestudios.com):
+Original: 
++1 (415) 907-3756
+Los Angeles, California, United States
+Tom
+Content Creator - StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 907-3756"
+  ],
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Erik Marechal (emarechal@gmail.com):
+Original: 
+Business Analyst
+M: +1 (650) 282-6859
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 282-6859"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Michael Lee (M.lee@gmail.com):
+Original: 
+Marketing Specialist | +1 (408) 770-2162
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 770-2162"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Isabel Allain (Iallain@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Mobile: +1 (415) 673-6041
+Desk: +1 (415) 915-3458
+Producer
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 673-6041",
+    "+1 (415) 915-3458"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Thomas Conceicao (Tom_conceicao@gmail.com):
+Original: 
+Content Creator
+M: +1 (415) 298-7126
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 298-7126"
+  ],
+  "job_title": "Content Creator"
+}
+========================================
+Signature for Benito Johnson (johnson.benito@gmail.com):
+Original: 
++1 (510) 229-9791
+Business Analyst
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 229-9791"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Michelle Lopez (lopez.Shelley@gmail.com):
+Original: 
++1 (650) 556-7817 | Shelleylopez@streamvibestudios.com
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 556-7817"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Darko Oostendorp (darkoo@gmail.com):
+Original: 
+Attorney
+StreamVibe Studios
++1 (510) 571-5069
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 571-5069"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Brittany Lee (Britt@gmail.com):
+Original: 
+Content Creator
+**********Parsed: 
+{
+  "job_title": "Content Creator"
+}
+========================================
+Signature for Germana Kroll (germana.kroll@streamvibestudios.com):
+Original: 
++1 (408) 711-8630 |
+StreamVibe Studios
+www.linkedin.com/in/germanakroll38
+Attorney
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 711-8630"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.linkedin.com/in/germanakroll38"
+  ]
+}
+========================================
+Signature for Jason Reeves (jasonreeves@gmail.com):
+Original: 
+StreamVibe Studios
+Marketing Specialist
++1 (408) 897-2467
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 897-2467"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for James Silva (Jsilva@gmail.com):
+Original: 
+Producer
+StreamVibe Studios
++1 (408) 359-8236
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 359-8236"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Amir Lee (amirl@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Marketing Specialist
++1 (510) 108-1510
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 108-1510"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Nout Collignon (n.collignon@gmail.com):
+Original: 
+Coordinator
+**********Parsed: 
+{
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Slobodan Reeves (sreeves@gmail.com):
+Original: 
++1 (510) 596-9607 | s.reeves@streamvibestudios.com
+Content Creator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 596-9607"
+  ],
+  "job_title": "Content Creator"
+}
+========================================
+Signature for Sebastiao Reising (s.reising@gmail.com):
+Original: 
++1 (408) 485-7535 | sebastiao.r@streamvibestudios.com
+Coordinator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 485-7535"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Cynthia Corral (Ccorral@gmail.com):
+Original: 
+Systems Administrator | +1 (408) 818-7955
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 818-7955"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for James Vera (Jamie_vera@gmail.com):
+Original: 
+Jamie
+Producer | +1 (415) 726-6177
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 726-6177"
+  ],
+  "job_title": "Producer"
+}
+========================================
+Signature for Denis Garrido (denis.garrido@gmail.com):
+Original: 
+Attorney
++1 (510) 557-3705
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 557-3705"
+  ],
+  "job_title": "Attorney"
+}
+========================================
+Signature for Lucca Trub (luccatrub@streamvibestudios.com):
+Original: 
+Director of Talent & Creator Relations
+W: www.streamvibestudios.com/people/luccatrub
+P: +1 (650) 729-2463
+StreamVibe Studios
+www.linkedin.com/in/luccatrub28
+Talent & Creator Relations
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 729-2463"
+  ],
+  "job_title": "Talent & Creator Relations",
+  "seniority": "Director",
+  "company": "StreamVibe Studios",
+  "department": "Talent & Creator Relations",
+  "websites": [
+    "www.streamvibestudios.com/people/luccatrub",
+    "www.linkedin.com/in/luccatrub28"
+  ]
+}
+========================================
+Signature for Elias Teixeira (Lias.teixeira@gmail.com):
+Original: 
+M: +1 (510) 962-6534
+Business Analyst
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 962-6534"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Michelle Robertson (Chelle.robertson@streamvibestudios.com):
+Original: 
+www.linkedin.com/in/chellerobertson96
++1 (510) 302-4019 |
+StreamVibe Studios
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 302-4019"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.linkedin.com/in/chellerobertson96"
+  ]
+}
+========================================
+Signature for Phileine Goncalves (phileine.g@streamvibestudios.com):
+Original: 
+Accountant
+
+Direct: +1 (408) 571-7229
+StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 571-7229"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Timothy Pimenta (Tpimenta@yahoo.com):
+Original: 
++1 (415) 472-9542
+Coordinator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 472-9542"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Michelle Gregory (Shely_gregory@streamvibestudios.com):
+Original: 
+Direct: +1 (650) 537-7140
+StreamVibe Studios
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 537-7140"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Michelle Fritsch (Shellie_fritsch@streamvibestudios.com):
+Original: 
+Marketing Specialist, Sales, Marketing & Audience Development
+StreamVibe Studios
++1 (415) 746-2245 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 746-2245"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "department": "Sales, Marketing & Audience Development"
+}
+========================================
+Signature for Silvia Faria (faria.silvia@hotmail.com):
+Original: 
++1 (650) 391-3095 | silvia@streamvibestudios.com
+Business Analyst
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 391-3095"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Nadine Barros (Nada@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+100 StreamVibe Studios Way, San Francisco, CA 94105
+Department: +1 (650) 820-7882
+Direct: +1 (650) 949-1081
+Technical Operations & Digital Infrastructure
+Director of Technical Operations & Digital Infrastructure
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 820-7882",
+    "+1 (650) 949-1081"
+  ],
+  "job_title": "Director of Technical Operations & Digital Infrastructure",
+  "seniority": "Director",
+  "company": "StreamVibe Studios",
+  "department": "Technical Operations & Digital Infrastructure",
+  "addresses": [
+    "100 StreamVibe Studios Way, San Francisco, CA 94105"
+  ]
+}
+========================================
+Signature for Maria Pilar Heath (maria.h@gmail.com):
+Original: 
+Accountant
+M: +1 (650) 639-8712
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 639-8712"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Elizabeth Davis (Elizadavis@hotmail.com):
+Original: 
+Producer | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for James Berg (Jamie@gmail.com):
+Original: 
+Producer | +1 (510) 160-6658
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 160-6658"
+  ],
+  "job_title": "Producer"
+}
+========================================
+Signature for Azra Demir (azrad@gmail.com):
+Original: 
+Attorney
++1 (650) 698-5005 | ademir@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 698-5005"
+  ],
+  "job_title": "Attorney"
+}
+========================================
+Signature for Flor Wauthier (flor_wauthier@streamvibestudios.com):
+Original: 
+Headquarters: Los Angeles, California, United States
+Media Inquiries: inquiries@streamvibestudios.com
+Chief Financial Officer (CFO) | StreamVibe Studios
+Direct Line: +1 (510) 676-3995
+Investor Relations: investor_relations@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 676-3995"
+  ],
+  "job_title": "Chief Financial Officer",
+  "seniority": "Chief",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Michele Pieper (michele_pieper@gmail.com):
+Original: 
++1 (510) 431-3103 | michelep@streamvibestudios.com
+Department Manager, Content Production & Development
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 431-3103"
+  ],
+  "job_title": "Department Manager",
+  "seniority": "Manager",
+  "department": "Content Production & Development"
+}
+========================================
+Signature for Shari Monti (smonti@gmail.com):
+Original: 
+Finance & Administration Manager | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Finance & Administration",
+  "seniority": "Manager",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Patricia Bouchet (T.bouchet@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Systems Administrator, Technical Operations & Digital Infrastructure
++1 (650) 217-4213 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 217-4213"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Germaine Alcolea (germaine.alcolea@gmail.com):
+Original: 
+Attorney
+StreamVibe Studios
++1 (650) 999-6518
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 999-6518"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Elena Kristoffersson (Hkristoffersson@yahoo.com):
+Original: 
++1 (415) 318-8590 | Helen_kristoffersson@streamvibestudios.com
+Chief Technology Officer (CTO)
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 318-8590"
+  ],
+  "job_title": "Chief Technology Officer",
+  "seniority": "Chief"
+}
+========================================
+Signature for Phileine Goncalves (pgoncalves@gmail.com):
+Original: 
+Accountant | +1 (408) 571-7229
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 571-7229"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Elin Echeverria (eline@gmail.com):
+Original: 
++1 (415) 335-5233
+StreamVibe Studios
+Coordinator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 335-5233"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Erika Giovine (egiovine@streamvibestudios.com):
+Original: 
+P: +1 (510) 848-2127
+Coordinator, StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 848-2127"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Michelle Gregory (Shely.g@gmail.com):
+Original: 
+Marketing Specialist | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Elizabeth Mispelen (Betty@streamvibestudios.com):
+Original: 
+Marketing Specialist, Sales, Marketing & Audience Development
++1 (415) 866-2893 |
+StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 866-2893"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "department": "Sales, Marketing & Audience Development"
+}
+========================================
+Signature for Erika Giovine (giovine.erika@gmail.com):
+Original: 
+Coordinator | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ronald Olsson (olsson.Ron@streamvibestudios.com):
+Original: 
+Business Analyst
++1 (650) 919-9754 |
+StreamVibe Studios
+www.linkedin.com/in/olssonron26
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 919-9754"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.linkedin.com/in/olssonron26"
+  ]
+}
+========================================
+Signature for Birgitta Martins (martins.birgitta@gmail.com):
+Original: 
+Director of Strategic Partnerships
++1 (415) 463-5409 | bmartins@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 463-5409"
+  ],
+  "job_title": "Director of Strategic Partnerships",
+  "seniority": "Director"
+}
+========================================
+Signature for Nadine Barros (Nbarros@hotmail.com):
+Original: 
+Director of Technical Operations & Digital Infrastructure | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Director of Technical Operations & Digital Infrastructure",
+  "seniority": "Director",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Elizabeth Zecchini (Bessie.z@hotmail.com):
+Original: 
++1 (415) 668-1111
+Content Creator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 668-1111"
+  ],
+  "job_title": "Content Creator"
+}
+========================================
+Signature for Dennis Hardy (Dennyhardy@streamvibestudios.com):
+Original: 
+Accountant
+
+Finance & Administration | StreamVibe Studios
+Phone: +1 (408) 365-3773
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 365-3773"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Jeffrey Peixoto (Jpeixoto@streamvibestudios.com):
+Original: 
+Systems Administrator - StreamVibe Studios
++1 (510) 660-2448
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 660-2448"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Martino Bramante (bramante.martino@gmail.com):
+Original: 
+Sales & Marketing Director
+M: +1 (510) 562-4038
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 562-4038"
+  ],
+  "job_title": "Sales & Marketing Director",
+  "seniority": "Director"
+}
+========================================
+Signature for Dennis Hardy (Dhardy@gmail.com):
+Original: 
+Accountant
+M: +1 (408) 874-6862
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 874-6862"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Ingried Renteria (irenteria@streamvibestudios.com):
+Original: 
+Business Analyst, StreamVibe Studios
+P: +1 (650) 200-2049
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 200-2049"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Charlene Berends (charlene.berends@streamvibestudios.com):
+Original: 
+Accountant
+
+Finance & Administration | StreamVibe Studios
+Facilities Team
+Mobile: +1 (408) 719-5518
+Desk: 3943
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 719-5518"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration",
+  "team": "Facilities Team"
+}
+========================================
+Signature for Clara Perry (Clarissa@streamvibestudios.com):
+Original: 
+Accountant, StreamVibe Studios
+P: +1 (510) 451-6645
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 451-6645"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Gaelle Begum (begum.gaelle@streamvibestudios.com):
+Original: 
+Accountant, Finance & Administration
+StreamVibe Studios
++1 (510) 171-9576 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 171-9576"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Thierry Zaccardo (zaccardo.thierry@streamvibestudios.com):
+Original: 
+Accountant, Finance & Administration
+StreamVibe Studios
++1 (510) 695-7034 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 695-7034"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Justin Anderson (Justina.a@streamvibestudios.com):
+Original: 
+Accountant
+StreamVibe Studios
+Direct: +1 (408) 271-9891
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 271-9891"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Maria Pilar Heath (maria.heath@streamvibestudios.com):
+Original: 
+P: +1 (650) 766-4127
+Accountant, StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 766-4127"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Samuel Jesus (Sammy@streamvibestudios.com):
+Original: 
++1 (510) 257-7117
+Accountant - StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 257-7117"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Gabriel Hultgren (Gabby@streamvibestudios.com):
+Original: 
+Accountant
+StreamVibe Studios
++1 (408) 486-7649 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 486-7649"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for David Pena (Davep@streamvibestudios.com):
+Original: 
+Accountant
+
+Finance & Administration | StreamVibe Studios
+Phone: +1 (650) 302-2168
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 302-2168"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Luciano Richards (lrichards@streamvibestudios.com):
+Original: 
+Attorney
+Legal, Compliance & Business Affairs | StreamVibe Studios
+Phone: +1 (650) 174-3134
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 174-3134"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs"
+}
+========================================
+Signature for Declan Pisano (declan_pisano@streamvibestudios.com):
+Original: 
+Attorney
+Legal, Compliance & Business Affairs | StreamVibe Studios
+Phone: +1 (510) 766-5696
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 766-5696"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs"
+}
+========================================
+Signature for Constance Reeves (Connie.r@gmail.com):
+Original: 
+Connie
+Marketing Specialist
++1 (510) 247-9491
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 247-9491"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Linda Rodriguez (rodriguez.Lindy@streamvibestudios.com):
+Original: 
+Office Hours: 9am - 6pm
+StreamVibe Studios
+https://calendly.com/rodriguezlindy
+Much appreciated
+Marketing Specialist, Vendor Management Team
++1 (415) 591-6515 |
+Lindy
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 591-6515"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "team": "Vendor Management Team",
+  "websites": [
+    "https://calendly.com/rodriguezlindy"
+  ]
+}
+========================================
+Signature for Brenda Hurst (Brandy.h@streamvibestudios.com):
+Original: 
+Systems Administrator
+Mobile: +1 (408) 708-8368
+StreamVibe Studios
+Desk: +1 (408) 697-3869
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 708-8368",
+    "+1 (408) 697-3869"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ann-Louise Hill (ann-louise.h@gmail.com):
+Original: 
+Systems Administrator | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Barbara Porras (Barbie.porras@comcast.net):
+Original: 
+Systems Administrator | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Robert Battisti (battisti.Robby@gmail.com):
+Original: 
+Systems Administrator | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Michele Pieper (michelep@streamvibestudios.com):
+Original: 
+Team Email: content_production_development@streamvibestudios.com
+StreamVibe Studios
+Los Angeles, California, United States
++1 (510) 431-3103 |
+Department Manager, Content Production & Development, Content Production & Development
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 431-3103"
+  ],
+  "job_title": "Department Manager",
+  "seniority": "Manager",
+  "company": "StreamVibe Studios",
+  "department": "Content Production & Development"
+}
+========================================
+Signature for Raymond Reeves (reeves.Ray@streamvibestudios.com):
+Original: 
+Building O4, 20th floor
+Content Creator
+Much appreciated
+Direct: +1 (650) 382-7577
+Facilities Team | StreamVibe Studios
+Ray
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 382-7577"
+  ],
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios",
+  "team": "Facilities Team"
+}
+========================================
+Signature for Elizabeth Zecchini (Bessie.z@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+StreamVibe Studios
+Content Creator | Content Production & Development
+**********Parsed: 
+{
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Brittany Lee (Britt@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+StreamVibe Studios
+Content Creator | Content Production & Development
+**********Parsed: 
+{
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Stephane Huerta (stephanehuerta@gmail.com):
+Original: 
+Accountant
+M: +1 (650) 864-4838
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 864-4838"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Gilles Robinson (gillesr@streamvibestudios.com):
+Original: 
+Accountant
+StreamVibe Studios
+Much appreciated
+Los Angeles, California, United States
++1 (415) 907-4760 |
+Facilities Team, Finance & Administration
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 907-4760"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration",
+  "team": "Facilities Team"
+}
+========================================
+Signature for Elena Kristoffersson (Helen_kristoffersson@streamvibestudios.com):
+Original: 
+www.streamvibestudios.com/people/helen_kristoffersson
+Chief Technology Officer (CTO)
+Assistant: Danielle Colon | danielle.colon@streamvibestudios.com | +1 (415) 787-2304
+Helen
+Mobile: +1 (415) 800-4570
+StreamVibe Studios | Innovation starts here
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 800-4570"
+  ],
+  "job_title": "Chief Technology Officer",
+  "seniority": "Chief",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.streamvibestudios.com/people/helen_kristoffersson"
+  ]
+}
+========================================
+Signature for Shari Monti (shari_monti@streamvibestudios.com):
+Original: 
+Building Z1, 6th floor
+Finance & Administration Manager
+StreamVibe Studios - Finance & Administration
+Assistant: Cynthia Andrews DVM | +1 (408) 503-9796
+Direct: +1 (408) 415-3822 | Mobile: +1 (408) 467-4921
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 503-9796",
+    "+1 (408) 415-3822",
+    "+1 (408) 467-4921"
+  ],
+  "job_title": "Finance & Administration Manager",
+  "seniority": "Manager",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Reiner Vieira (reiner.v@gmail.com):
+Original: 
+M: +1 (408) 456-2761
+Business Analyst
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 456-2761"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Silvia Faria (silvia@streamvibestudios.com):
+Original: 
+Much appreciated
+Business Analyst - StreamVibe Studios
+Los Angeles, California, United States
++1 (650) 391-3095
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 391-3095"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Marcelo Vincent (mvincent@streamvibestudios.com):
+Original: 
++1 (408) 825-3003 |
+StreamVibe Studios
+Systems Administrator, Technical Operations & Digital Infrastructure
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 825-3003"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "department": "Technical Operations & Digital Infrastructure"
+}
+========================================
+Signature for Aurore Swart (swart.aurore@gmail.com):
+Original: 
+Systems Administrator
++1 (415) 865-2209 | aurore_swart@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 865-2209"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Michelle Barbier (S.barbier@gmail.com):
+Original: 
++1 (510) 945-6705
+Shelley
+StreamVibe Studios
+Content Creator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 945-6705"
+  ],
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Marcelo Vincent (marcelo_vincent@gmail.com):
+Original: 
++1 (408) 825-3003
+Systems Administrator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 825-3003"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Robert Battisti (Robbyb@streamvibestudios.com):
+Original: 
+Systems Administrator
+Building Q3, 10th floor
+Direct: +1 (510) 724-5856
+Much appreciated
+Robby
+Facilities Team | StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 724-5856"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "team": "Facilities Team"
+}
+========================================
+Signature for Aida Casale (acasale@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Coordinator
+Direct: +1 (650) 640-5020
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 640-5020"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Henriette Norman (norman.henriette@streamvibestudios.com):
+Original: 
+Coordinator
+StreamVibe Studios
+Desk: +1 (408) 483-9934
+Mobile: +1 (408) 624-7346
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 483-9934",
+    "+1 (408) 624-7346"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Erik Marechal (erikm@streamvibestudios.com):
+Original: 
+Direct: +1 (650) 832-5629
+StreamVibe Studios
+Business Analyst
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 832-5629"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Zoey Dupuy (dupuy.zoey@gmail.com):
+Original: 
+Business Analyst | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Aurore Swart (aurore_swart@streamvibestudios.com):
+Original: 
+Systems Administrator, Business Operations Team
+StreamVibe Studios
+Slack: @aurore_swart
+Direct: +1 (415) 865-2209
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 865-2209"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "team": "Business Operations Team"
+}
+========================================
+Signature for James Cavalcanti (Jcavalcanti@streamvibestudios.com):
+Original: 
+Marketing Specialist | Sales, Marketing & Audience Development
+StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Linda Rodriguez (L.rodriguez@yahoo.com):
+Original: 
+Marketing Specialist
+Lindy
++1 (415) 591-6515
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 591-6515"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Michael Lee (M.lee@streamvibestudios.com):
+Original: 
+Direct: +1 (408) 770-2162
+StreamVibe Studios
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 770-2162"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ashleigh Lee (ashleigh@gmail.com):
+Original: 
+Marketing Specialist | +1 (650) 839-5757
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 839-5757"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Thierry Zaccardo (thierryzaccardo@gmail.com):
+Original: 
+Accountant
++1 (510) 695-7034
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 695-7034"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Elizabeth Gaytan (Lizzy_gaytan@hotmail.com):
+Original: 
+Producer | +1 (415) 212-9925
+Lizzy
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 212-9925"
+  ],
+  "job_title": "Producer"
+}
+========================================
+Signature for Elizabeth Allan (Lib.a@gmail.com):
+Original: 
+Lib
+Much appreciated
++1 (650) 570-1220 | Lallan@streamvibestudios.com
+Producer
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 570-1220"
+  ],
+  "job_title": "Producer"
+}
+========================================
+Signature for Charlene Berends (charlene.b@gmail.com):
+Original: 
+Accountant
+StreamVibe Studios
++1 (408) 228-5921
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 228-5921"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for James Moreira (Jimmoreira@gmail.com):
+Original: 
+Producer
+M: +1 (510) 786-5880
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 786-5880"
+  ],
+  "job_title": "Producer"
+}
+========================================
+Signature for Elizabeth Allan (Lallan@streamvibestudios.com):
+Original: 
+Lib
+StreamVibe Studios
+Much appreciated
+Producer
++1 (650) 570-1220 |
+Process Improvement Team | Content Production & Development
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 570-1220"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios",
+  "team": "Process Improvement Team"
+}
+========================================
+Signature for Jakob Andersson (Jakea@gmail.com):
+Original: 
+Accountant | +1 (408) 293-9846
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 293-9846"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Lisa Wilson (Lwilson@gmail.com):
+Original: 
+Accountant | +1 (510) 364-8838
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 364-8838"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Alexandra Arteaga (Sandra.arteaga@gmail.com):
+Original: 
+Coordinator | +1 (408) 383-1274
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 383-1274"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Beverley Trujillo (trujillo.beverley@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Process Improvement Team, Legal, Compliance & Business Affairs
+Los Angeles, California, United States
+Attorney
++1 (650) 616-6955 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 616-6955"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs",
+  "team": "Process Improvement Team"
+}
+========================================
+Signature for Elizabeth Vaz (Lvaz@streamvibestudios.com):
+Original: 
+Marketing Specialist, StreamVibe Studios
+P: +1 (408) 467-1047
+Much appreciated
+Lizzy
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 467-1047"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ashleigh Lee (ashleigh.lee@streamvibestudios.com):
+Original: 
+Sales, Marketing & Audience Development | StreamVibe Studios
+Marketing Specialist
+Phone: +1 (650) 839-5757
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 839-5757"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "department": "Sales, Marketing & Audience Development"
+}
+========================================
+Signature for Sophia Cortez (Sophie@streamvibestudios.com):
+Original: 
+Accountant | Finance & Administration
+
+StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Gilles Robinson (robinson.gilles@gmail.com):
+Original: 
+Accountant | +1 (415) 907-4760
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 907-4760"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Christie Dippel (cdippel@hotmail.com):
+Original: 
+Attorney | +1 (650) 157-7709
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 157-7709"
+  ],
+  "job_title": "Attorney"
+}
+========================================
+Signature for Germana Kroll (germanakroll@aol.com):
+Original: 
+Attorney
+**********Parsed: 
+{
+  "job_title": "Attorney"
+}
+========================================
+Signature for Luciano Richards (lrichards@yahoo.com):
+Original: 
+Attorney
+**********Parsed: 
+{
+  "job_title": "Attorney"
+}
+========================================
+Signature for Beverley Trujillo (beverley.t@hotmail.com):
+Original: 
+Attorney
+**********Parsed: 
+{
+  "job_title": "Attorney"
+}
+========================================
+Signature for Michelle Collins (Scollins@streamvibestudios.com):
+Original: 
++1 (510) 130-1774
+StreamVibe Studios
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 130-1774"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Thomas Barnett (Tommyb@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Marketing Specialist
++1 (510) 864-7067 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 864-7067"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Nathalie Miltenburg (nathalie_miltenburg@streamvibestudios.com):
+Original: 
++1 (408) 417-8473
+Accountant - StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 417-8473"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Elizabeth Gaytan (Lgaytan@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Producer
+Lizzy
++1 (415) 212-9925 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 212-9925"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Svetlana Wiek (svetlana.w@hotmail.com):
+Original: 
+Accountant
++1 (510) 172-6303
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 172-6303"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Elizabeth Mol (Bettym@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+P: +1 (650) 841-2036
+Marketing Specialist | Facilities Team
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 841-2036"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "team": "Facilities Team"
+}
+========================================
+Signature for Jason Reeves (jason@streamvibestudios.com):
+Original: 
+Marketing Specialist, StreamVibe Studios
+P: +1 (408) 897-2467
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 897-2467"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Michelle Lopez (Shelleylopez@streamvibestudios.com):
+Original: 
+Marketing Specialist, Sales, Marketing & Audience Development
+StreamVibe Studios
++1 (650) 556-7817 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 556-7817"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "department": "Sales, Marketing & Audience Development"
+}
+========================================
+Signature for Thomas Shah (Tommy_shah@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Marketing Specialist
+www.linkedin.com/in/tommy_shah67
++1 (650) 390-5113 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 390-5113"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.linkedin.com/in/tommy_shah67"
+  ]
+}
+========================================
+Signature for Christopher Reeves (Kreeves@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+Marketing Specialist - StreamVibe Studios
++1 (408) 773-3225
+Kit
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 773-3225"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ugo Huls (ugo.huls@yahoo.com):
+Original: 
++1 (408) 375-5032
+Business Analyst
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 375-5032"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Thomas Barnett (Tommyb@gmail.com):
+Original: 
++1 (510) 864-7067
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 864-7067"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Cristina Hagman (c.hagman@gmail.com):
+Original: 
+Attorney | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Gustav Overdijk (gustav.overdijk@gmail.com):
+Original: 
+Attorney | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Eric Leclercq (Rleclercq@hotmail.com):
+Original: 
+Attorney | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Megan Amo (Megamo@hotmail.com):
+Original: 
+Attorney | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Eric Leclercq (Rickl@streamvibestudios.com):
+Original: 
+Attorney
+Legal, Compliance & Business Affairs | StreamVibe Studios
+Phone: +1 (510) 236-8355
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 236-8355"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs"
+}
+========================================
+Signature for Constance Reeves (C.reeves@streamvibestudios.com):
+Original: 
+Sales, Marketing & Audience Development | StreamVibe Studios
+Marketing Specialist
+Phone: +1 (510) 247-9491
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 247-9491"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Amir Lee (amir.lee@gmail.com):
+Original: 
+Marketing Specialist
++1 (510) 108-1510 | amirl@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 108-1510"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Bo Kuhnert (bo.kuhnert@gmail.com):
+Original: 
+Systems Administrator
++1 (650) 674-3067 | bo@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 674-3067"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Jose Antonio Centeno (josecenteno@streamvibestudios.com):
+Original: 
+Coordinator, Business Operations Team
+StreamVibe Studios
+Much appreciated
+Slack: @josecenteno
+Direct: +1 (510) 865-5087
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 865-5087"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios",
+  "team": "Business Operations Team"
+}
+========================================
+Signature for Theophile Carr (theophilec@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Coordinator
++1 (408) 996-8015 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 996-8015"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Luis Angel Pincherle (luis.pincherle@streamvibestudios.com):
+Original: 
++1 (510) 173-6674 |
+StreamVibe Studios
+Coordinator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 173-6674"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Adam Garcia (agarcia@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+StreamVibe Studios
+Coordinator | Talent & Creator Relations
+**********Parsed: 
+{
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios",
+  "department": "Talent & Creator Relations"
+}
+========================================
+Signature for Richard Williams (williams.Ricky@streamvibestudios.com):
+Original: 
+Coordinator
++1 (408) 402-1247 |
+StreamVibe Studios
+www.linkedin.com/in/williamsricky64
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 402-1247"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.linkedin.com/in/williamsricky64"
+  ]
+}
+========================================
+Signature for Nout Collignon (nout_collignon@streamvibestudios.com):
+Original: 
+Direct: +1 (408) 230-1857
+Coordinator
+StreamVibe Studios
+Much appreciated
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 230-1857"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Alexandra Arteaga (Sandraa@streamvibestudios.com):
+Original: 
++1 (408) 383-1274 |
+StreamVibe Studios
+Coordinator, Talent & Creator Relations
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 383-1274"
+  ],
+  "job_title": "Coordinator, Talent & Creator Relations",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Nelly Andrews (nellyandrews@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Coordinator
+Direct: +1 (510) 946-8553
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 946-8553"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Timothy Pimenta (Timpimenta@streamvibestudios.com):
+Original: 
+Phone: +1 (415) 472-9542
+Coordinator
+Talent & Creator Relations | StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 472-9542"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios",
+  "department": "Talent & Creator Relations"
+}
+========================================
+Signature for Sebastiao Reising (sebastiao.r@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Coordinator
++1 (408) 485-7535 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 485-7535"
+  ],
+  "job_title": "Coordinator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Slobodan Reeves (s.reeves@streamvibestudios.com):
+Original: 
++1 (510) 596-9607
+StreamVibe Studios
+Content Creator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 596-9607"
+  ],
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Courtney Reeves (reeves.Curt@streamvibestudios.com):
+Original: 
+P: +1 (650) 178-3215
+Content Creator, StreamVibe Studios
+Curt
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 178-3215"
+  ],
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Justin Anderson (Justina.a@icloud.com):
+Original: 
+Accountant
+
+M: +1 (408) 692-7940
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 692-7940"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Jose Antonio Centeno (centeno.jose@gmail.com):
+Original: 
+Coordinator | +1 (510) 865-5087
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 865-5087"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Thomas Manjon (Tommy.manjon@streamvibestudios.com):
+Original: 
+Producer
+Direct: +1 (650) 430-1293
+StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 430-1293"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Julia Flynn (Jill.flynn@gmail.com):
+Original: 
+Business Analyst
++1 (510) 640-2165 | Jill@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 640-2165"
+  ],
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Benjamin Galuppi (Benny@streamvibestudios.com):
+Original: 
+P: +1 (415) 981-9612
+Systems Administrator, StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 981-9612"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ann-Louise Hill (ann-louiseh@streamvibestudios.com):
+Original: 
++1 (408) 474-5085 |
+StreamVibe Studios
+Systems Administrator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 474-5085"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Elizabeth Vaz (Lizzy@gmail.com):
+Original: 
+M: +1 (408) 923-7717
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 923-7717"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Richard Williams (williams.Ricky@gmail.com):
+Original: 
+Ricky
+Coordinator
+M: +1 (408) 751-9353
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 751-9353"
+  ],
+  "job_title": "Coordinator"
+}
+========================================
+Signature for Michelle Collins (S.collins@yahoo.com):
+Original: 
++1 (510) 130-1774
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 130-1774"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Thomas Manjon (Tommy.m@gmail.com):
+Original: 
+Producer
+**********Parsed: 
+{
+  "job_title": "Producer"
+}
+========================================
+Signature for Linda Rodriguez (Lynn@streamvibestudios.com):
+Original: 
+P: +1 (510) 387-5950
+Producer, StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 387-5950"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for James Silva (Jsilva@streamvibestudios.com):
+Original: 
+Producer
+StreamVibe Studios
++1 (408) 359-8236 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 359-8236"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Zoey Dupuy (zdupuy@streamvibestudios.com):
+Original: 
+Business Analyst
++1 (650) 629-9728 |
+StreamVibe Studios
+Business Operations Team | Strategic Partnerships & Business Development
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 629-9728"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios",
+  "team": "Business Operations Team"
+}
+========================================
+Signature for Elias Teixeira (Lteixeira@streamvibestudios.com):
+Original: 
+Business Analyst, StreamVibe Studios
+Lias
+P: +1 (510) 948-7107
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 948-7107"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Ugo Huls (ugo.h@streamvibestudios.com):
+Original: 
+Phone: +1 (408) 375-5032
+Business Analyst
+Strategic Partnerships & Business Development | StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 375-5032"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Reiner Vieira (reiner.vieira@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Business Analyst
+Direct: +1 (408) 993-7727
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 993-7727"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Laura Haring (lharing@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Business Analyst
++1 (510) 470-4379 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 470-4379"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Jennifer Anthony (Janthony@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+Business Analyst - StreamVibe Studios
++1 (415) 777-1721
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 777-1721"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Jessica Warren (Jwarren@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Business Analyst
++1 (650) 520-2335 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 520-2335"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Julia Flynn (Jill@streamvibestudios.com):
+Original: 
++1 (510) 640-2165
+Business Analyst - StreamVibe Studios
+Los Angeles, California, United States
+Jill
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 640-2165"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Benito Johnson (b.johnson@streamvibestudios.com):
+Original: 
+Business Analyst, StreamVibe Studios
+P: +1 (510) 229-9791
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 229-9791"
+  ],
+  "job_title": "Business Analyst",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Jeffrey Peixoto (Jeff@gmail.com):
+Original: 
+Systems Administrator
+**********Parsed: 
+{
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Adelina Traore (adelina_traore@gmail.com):
+Original: 
+Systems Administrator
+**********Parsed: 
+{
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Mariechen Piret (m.piret@gmail.com):
+Original: 
+Systems Administrator
+**********Parsed: 
+{
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Luara Dussen (luaradussen@gmail.com):
+Original: 
+Systems Administrator
+**********Parsed: 
+{
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Patricia Bouchet (T.bouchet@icloud.com):
+Original: 
+Systems Administrator
+**********Parsed: 
+{
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Christie Dippel (christie@streamvibestudios.com):
+Original: 
+Attorney
+StreamVibe Studios
++1 (650) 157-7709
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 157-7709"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Darko Oostendorp (doostendorp@streamvibestudios.com):
+Original: 
+Attorney
+Phone: +1 (510) 571-5069
+Legal, Compliance & Business Affairs | StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 571-5069"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs"
+}
+========================================
+Signature for Elizabeth Mol (mol.Betty@gmail.com):
+Original: 
+Marketing Specialist
+Betty
+**********Parsed: 
+{
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for James Cavalcanti (Jimmie@gmail.com):
+Original: 
+Marketing Specialist
++1 (415) 205-9293
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 205-9293"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Lisa Wilson (Liz.wilson@streamvibestudios.com):
+Original: 
+Accountant
++1 (510) 364-8838
+StreamVibe Studios
+Liz
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 364-8838"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Courtney Reeves (Curtr@gmail.com):
+Original: 
+Content Creator | StreamVibe Studios
+Much appreciated
+**********Parsed: 
+{
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Thomas Shah (Tommy@gmail.com):
+Original: 
+Marketing Specialist | StreamVibe Studios
+Marketing Specialist | +1 (650) 390-5113
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 390-5113"
+  ],
+  "job_title": "Marketing Specialist",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Christopher Reeves (K.reeves@gmail.com):
+Original: 
+Marketing Specialist | +1 (408) 773-3225
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 773-3225"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Michelle Robertson (Chelle@hotmail.com):
+Original: 
+M: +1 (510) 108-4660
+Marketing Specialist
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 108-4660"
+  ],
+  "job_title": "Marketing Specialist"
+}
+========================================
+Signature for Mariechen Piret (mariechenpiret@streamvibestudios.com):
+Original: 
+Systems Administrator
+Mobile: +1 (510) 790-5317
+StreamVibe Studios
+Desk: +1 (510) 518-9562
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 790-5317",
+    "+1 (510) 518-9562"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Victoria Oneal (Tory_oneal@streamvibestudios.com):
+Original: 
+Systems Administrator | Technical Operations & Digital Infrastructure
+Systems Administrator
+StreamVibe Studios
++1 (650) 397-3620 |
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 397-3620"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "department": "Technical Operations & Digital Infrastructure"
+}
+========================================
+Signature for Lucca Trub (luccat@yahoo.com):
+Original: 
+Director of Talent & Creator Relations | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Director of Talent & Creator Relations",
+  "seniority": "Director",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Raymond Reeves (Ray@gmail.com):
+Original: 
+Ray
++1 (650) 382-7577 | reeves.Ray@streamvibestudios.com
+Content Creator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 382-7577"
+  ],
+  "job_title": "Content Creator"
+}
+========================================
+Signature for Svetlana Wiek (svetlanawiek@streamvibestudios.com):
+Original: 
+Accountant
+
+StreamVibe Studios
+Direct: +1 (510) 172-6303
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 172-6303"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Stephane Huerta (s.huerta@streamvibestudios.com):
+Original: 
+Accountant
+
+Finance & Administration | StreamVibe Studios
+Phone: +1 (650) 220-6464
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 220-6464"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios",
+  "department": "Finance & Administration"
+}
+========================================
+Signature for Jakob Andersson (Jakea@streamvibestudios.com):
+Original: 
+Accountant
+
+StreamVibe Studios
+Desk: +1 (408) 293-9846
+Mobile: +1 (408) 644-9968
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 293-9846",
+    "+1 (408) 644-9968"
+  ],
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Cristina Hagman (cristina@streamvibestudios.com):
+Original: 
+StreamVibe Studios
++1 (408) 400-7436 |
+Attorney
+www.linkedin.com/in/cristina98
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 400-7436"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "websites": [
+    "www.linkedin.com/in/cristina98"
+  ]
+}
+========================================
+Signature for Michelle Barbier (Shelley_barbier@streamvibestudios.com):
+Original: 
++1 (510) 945-6705
+Shelley
+Los Angeles, California, United States
+Content Creator - StreamVibe Studios
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 945-6705"
+  ],
+  "job_title": "Content Creator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Gaelle Begum (g.begum@gmail.com):
+Original: 
+Accountant
+**********Parsed: 
+{
+  "job_title": "Accountant"
+}
+========================================
+Signature for Declan Pisano (dpisano@hotmail.com):
+Original: 
+Attorney
+StreamVibe Studios
++1 (510) 766-5696
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 766-5696"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for James Moreira (Jim.moreira@streamvibestudios.com):
+Original: 
+Producer | Content Production & Development
+StreamVibe Studios
+Los Angeles, California, United States
+Jim
+**********Parsed: 
+{
+  "job_title": "Producer",
+  "company": "StreamVibe Studios",
+  "department": "Content Production & Development"
+}
+========================================
+Signature for Noa Onisto (noa.o@streamvibestudios.com):
+Original: 
+Systems Administrator, StreamVibe Studios
+P: +1 (650) 699-7209
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 699-7209"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "slack_handles": "[]"
+}
+========================================
+Signature for Barbara Porras (Barbie@streamvibestudios.com):
+Original: 
++1 (510) 116-7139 |
+StreamVibe Studios
+Systems Administrator
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 116-7139"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Elizabeth Davis (Eliza_davis@streamvibestudios.com):
+Original: 
+Producer, Content Production & Development
+StreamVibe Studios
++1 (415) 706-6702 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 706-6702"
+  ],
+  "job_title": "Producer",
+  "company": "StreamVibe Studios",
+  "department": "Content Production & Development"
+}
+========================================
+Signature for Linda Rodriguez (Lynnr@gmail.com):
+Original: 
+Producer
++1 (510) 387-5950 | Lynn@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 387-5950"
+  ],
+  "job_title": "Producer"
+}
+========================================
+Signature for Gabriel Hultgren (Gabby@yahoo.com):
+Original: 
+Accountant
+
++1 (408) 486-7649
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 486-7649"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Samuel Jesus (Sjesus@hotmail.com):
+Original: 
+Sammy
+Accountant | +1 (510) 257-7117
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 257-7117"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Martino Bramante (martino_bramante@streamvibestudios.com):
+Original: 
+T: +1 (510) 493-7347
+Sales, Marketing & Audience Development | StreamVibe Studios
+Office Hours: 9am - 6pm
+Sales & Marketing Director
+www.streamvibestudios.com/people/martino_bramante
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 493-7347"
+  ],
+  "job_title": "Sales & Marketing Director",
+  "seniority": "Director",
+  "company": "StreamVibe Studios",
+  "department": "Sales, Marketing & Audience Development",
+  "websites": [
+    "www.streamvibestudios.com/people/martino_bramante"
+  ]
+}
+========================================
+Signature for Caleb Lane (Clane@streamvibestudios.com):
+Original: 
+Legal, Compliance & Business Affairs
+StreamVibe Studios
+100 StreamVibe Studios Way, San Francisco, CA 94105
+Department: +1 (408) 102-8001
+Director of Legal, Compliance & Business Affairs
+Direct: +1 (408) 887-1615
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 102-8001",
+    "+1 (408) 887-1615"
+  ],
+  "job_title": "Director of Legal, Compliance & Business Affairs",
+  "seniority": "Director",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs",
+  "addresses": [
+    "100 StreamVibe Studios Way, San Francisco, CA 94105"
+  ]
+}
+========================================
+Signature for Gustav Overdijk (gustav_overdijk@streamvibestudios.com):
+Original: 
+Attorney, StreamVibe Studios
+
+P: +1 (415) 306-5325
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 306-5325"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Germaine Alcolea (galcolea@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+StreamVibe Studios
+Attorney | Legal, Compliance & Business Affairs
+**********Parsed: 
+{
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios",
+  "department": "Legal, Compliance & Business Affairs"
+}
+========================================
+Signature for Maximilian Rocca (m.rocca@streamvibestudios.com):
+Original: 
+Los Angeles, California, United States
+StreamVibe Studios
+Attorney | Legal, Compliance & Business Affairs
+**********Parsed: 
+{
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Azra Demir (ademir@streamvibestudios.com):
+Original: 
+StreamVibe Studios
+Attorney, Legal, Compliance & Business Affairs
++1 (650) 698-5005 |
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 698-5005"
+  ],
+  "job_title": "Attorney, Legal, Compliance & Business Affairs",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Megan Amo (Meg.amo@streamvibestudios.com):
+Original: 
+Attorney, StreamVibe Studios
+P: +1 (510) 464-8180
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 464-8180"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Denis Garrido (dgarrido@streamvibestudios.com):
+Original: 
+Attorney
+StreamVibe Studios
+Direct: +1 (510) 557-3705
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 557-3705"
+  ],
+  "job_title": "Attorney",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Luara Dussen (luaradussen@streamvibestudios.com):
+Original: 
++1 (415) 638-4001 |
+StreamVibe Studios
+Systems Administrator, Technical Operations & Digital Infrastructure
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 638-4001"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "department": "Technical Operations & Digital Infrastructure"
+}
+========================================
+Signature for Noa Onisto (onisto.noa@gmail.com):
+Original: 
+StreamVibe Studios
+Systems Administrator
++1 (650) 699-7209
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 699-7209"
+  ],
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Clara Perry (Clarissa_perry@gmail.com):
+Original: 
+Accountant | +1 (510) 451-6645
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (510) 451-6645"
+  ],
+  "job_title": "Accountant"
+}
+========================================
+Signature for Caleb Lane (Clane@gmail.com):
+Original: 
+Director of Legal, Compliance & Business Affairs
++1 (408) 887-1615 | Clane@streamvibestudios.com
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (408) 887-1615"
+  ],
+  "job_title": "Director of Legal, Compliance & Business Affairs",
+  "seniority": "Director"
+}
+========================================
+Signature for Javi Vallin (j.vallin@comcast.net):
+Original: 
+Chief Executive Officer (CEO) | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Chief Executive Officer",
+  "seniority": "Executive",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Adelina Traore (adelinatraore@streamvibestudios.com):
+Original: 
+Systems Administrator | Technical Operations & Digital Infrastructure
+StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "department": "Technical Operations & Digital Infrastructure"
+}
+========================================
+Signature for Cynthia Corral (Ccorral@streamvibestudios.com):
+Original: 
+Systems Administrator | Technical Operations & Digital Infrastructure
+StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "job_title": "Systems Administrator",
+  "company": "StreamVibe Studios",
+  "department": "Technical Operations & Digital Infrastructure"
+}
+========================================
+Signature for Laura Haring (laurah@gmail.com):
+Original: 
+Business Analyst
+**********Parsed: 
+{
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Ronald Olsson (Ron@yahoo.com):
+Original: 
+Business Analyst
+**********Parsed: 
+{
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Jennifer Anthony (Jena@gmail.com):
+Original: 
+Business Analyst
+**********Parsed: 
+{
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Ingried Renteria (irenteria@aol.com):
+Original: 
+Business Analyst
+**********Parsed: 
+{
+  "job_title": "Business Analyst"
+}
+========================================
+Signature for Jean Valentine (Jane_valentine@hotmail.com):
+Original: 
+Accountant | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Sophia Cortez (Sophie_cortez@gmail.com):
+Original: 
+Accountant | StreamVibe Studios
+**********Parsed: 
+{
+  "job_title": "Accountant",
+  "company": "StreamVibe Studios"
+}
+========================================
+Signature for Benjamin Galuppi (Benny.galuppi@gmail.com):
+Original: 
+Systems Administrator
+Systems Administrator | +1 (415) 981-9612
++1 (415) 981-9612
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (415) 981-9612"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for Ana Luiza Hurtado (ahurtado@gmail.com):
+Original: 
+Systems Administrator
++1 (650) 738-6658
+**********Parsed: 
+{
+  "phone_numbers": [
+    "+1 (650) 738-6658"
+  ],
+  "job_title": "Systems Administrator"
+}
+========================================
+Signature for James Vera (vera.Jamie@streamvibestudios.com):
+Original: 
+Producer | Content Production & Development
+StreamVibe Studios
+Los Angeles, California, United States
+**********Parsed: 
+{
+  "job_title": "Producer",
+  "company": "StreamVibe Studios",
+  "department": "Content Production & Development"
+}
+========================================

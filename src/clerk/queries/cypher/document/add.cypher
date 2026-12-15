@@ -1,0 +1,1 @@
+MATCH d:{document_type} 

@@ -1,0 +1,3 @@
+CREATE CONSTRAINT {name} IF NOT EXISTS
+FOR ()-[r:{type}]-()
+REQUIRE r.{var} IS NOT NULL;
